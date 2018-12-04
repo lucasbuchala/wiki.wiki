@@ -1,2 +1,8 @@
 * [[Markdown]]
+* [[Pod]], [[POD]]
+* [[Creole]]
+* [[RDoc]]
+* [[Pandoc]]
+* [[txt2tags]]
+* [[reStructuredText]]
 * [[Languages]]
