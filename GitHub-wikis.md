@@ -1,5 +1,6 @@
 ```
 git clone https://github.com/lucasbuchala/wiki.wiki.git
+git clone https://github.com/lucasbuchala/wiki.wiki.git wiki
 
 $ git remote -v
 origin  https://github.com/lucasbuchala/wiki.wiki.git (fetch)
